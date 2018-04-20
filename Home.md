@@ -14,5 +14,10 @@ Just install the following libraries in your IDE:
 * WiFiManager (via Arduino Library Manager)
 * NtpClientLib (via Arduino Library Manager)
 
-
 Then flash it, using a NodeMCU Board Setting.
+
+## List of possible enhancements
+* Web UI for timezone and other settings
+* Timer functionality
+* Sound support
+* Tetris game
